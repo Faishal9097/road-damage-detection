@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# Dataset
+data/
+dataset/
+randomized_dataset/
+randomized_dataset_10_percent/
+
+# Model Weights
+*.pt
+*.onnx
+results/
+models/
+predictions/
+
+# Logs
+logs/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# System
+.DS_Store
+Thumbs.db
