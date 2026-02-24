@@ -1,4 +1,4 @@
-# 🛣️ Road Damage Detection using YOLOv8
+# Road Damage Detection using YOLOv8
 
 An end-to-end deep learning pipeline for detecting road damages using
 YOLOv8. This project includes dataset management, analysis, training,
@@ -6,13 +6,13 @@ inference, and automated submission generation.
 
 ------------------------------------------------------------------------
 
-## 📌 Project Overview
+## Project Overview
 
 Road infrastructure monitoring is crucial for public safety and smart
 city planning. This project detects multiple types of road damage from
 images using YOLOv8.
 
-### 🎯 Detected Classes
+### Detected Classes
 
 -   Longitudinal Crack
 -   Transverse Crack
@@ -22,7 +22,7 @@ images using YOLOv8.
 
 ------------------------------------------------------------------------
 
-## 🧠 Model Details
+## Model Details
 
 -   Model: **YOLOv8m**
 -   Framework: PyTorch + Ultralytics
@@ -33,7 +33,7 @@ images using YOLOv8.
 
 ------------------------------------------------------------------------
 
-## 📊 Validation Results
+## Validation Results
 
   Metric      Score
   ----------- --------
@@ -44,7 +44,7 @@ images using YOLOv8.
 
 ------------------------------------------------------------------------
 
-## 📂 Project Structure
+## Project Structure
 
     road-damage-detection/
     │
@@ -64,7 +64,7 @@ images using YOLOv8.
 
 ------------------------------------------------------------------------
 
-## ⚙️ Installation
+## Installation
 
 ``` bash
 git clone https://github.com/YOUR_USERNAME/road-damage-detection.git
@@ -74,7 +74,7 @@ pip install -r requirements.txt
 
 ------------------------------------------------------------------------
 
-## 📦 Dataset Setup
+## Dataset Setup
 
 Place your dataset inside:
 
@@ -97,7 +97,7 @@ python main.py --setup
 
 ------------------------------------------------------------------------
 
-## 🚀 Usage
+## Usage
 
 ### Analyze Dataset
 
@@ -125,7 +125,7 @@ python main.py --all
 
 ------------------------------------------------------------------------
 
-## 🧩 Features
+## Features
 
 -   Modular architecture
 -   Automatic dataset verification
@@ -138,7 +138,7 @@ python main.py --all
 
 ------------------------------------------------------------------------
 
-## 🔧 Future Improvements
+## Future Improvements
 
 -   Hyperparameter tuning
 -   Larger YOLOv8 variants (YOLOv8l / YOLOv8x)
@@ -148,13 +148,13 @@ python main.py --all
 
 ------------------------------------------------------------------------
 
-## 👨‍💻 Author
+## Author
 
 **Faishal Abrar**\
 B.Tech Student \| AI/ML Enthusiast
 
 ------------------------------------------------------------------------
 
-## 📜 License
+## License
 
 This project is for educational and research purposes.
